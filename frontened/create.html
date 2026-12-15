@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Context | Your own Personal AI Assistant</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/create.css">
+    <link rel="shortcut icon" href="context.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <div class="register-card">
+        <img src="context.png" alt="Context">
+        <div class="registerhead">
+            <h3>Sign up to Context</h3>
+            <p>Enter your credentials below !</p>
+        </div>
+        <div class="credentials">
+            <h3>Username</h3>
+            <input type="text" name="register-username" id="register-username" placeholder="alex_morgan">
+            <i class="bi bi-person" id="person"></i>
+            <small id="username-error"></small>
+            <h3>Full Name</h3>
+            <input type="text" name="register-name" id="register-name" placeholder="Alex Morgan">
+            <i class="bi bi-person" id="person-name"></i>
+            <small id="name-error"></small>
+            <h3>Email</h3>
+            <input type="text" name="register-email" id="register-email" placeholder="alex@gmail.com">
+            <i class="bi bi-envelope" id="email"></i>
+            <small id="email-error"></small>
+            <h3>Password</h3>
+            <input type="password" name="register-password" id="register-password" placeholder="•••••••••">
+            <i class="bi bi-lock" id="lock"></i>
+            <small id="password-error"></small>
+        </div>
+        <button id="register">Sign Up</button>
+        <h4 class="login">Already have an account? <a href="/login">Sign in here</a></h4>
+        <hr>
+        <h5><i class="bi bi-shield"></i>All data encrypted & secure.</h5>
+    </div>
+</body>
+<script src="create.js"></script>
+</html>

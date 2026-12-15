@@ -1,0 +1,384 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0A0A0A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    height: 90vh;
+    width: 29vw;
+    background-color: #252525;
+    margin-top: 5.5vh;
+    border: 1px solid #303030;
+    border-radius: 35px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 50px;
+    box-sizing: border-box;
+    flex-direction: column;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, white);
+}
+
+.login-card img {
+    height: 50px;
+    width: 50px;
+    background-color: #303030;
+    border: 1px solid #303030;
+    box-shadow: #0A0A0A;
+    border-radius: 10px;
+    padding: 4px;
+    margin: 0px;
+    margin-left: -14px;
+    align-self: center;
+}
+
+.loginhead {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.login-card h3 {
+    color: azure;
+    font-size: 26px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    margin-left: 39px;
+    white-space: nowrap;
+}
+
+.login-card p {
+    color: #dad8d8;
+    font-size: 12px;
+    margin-left: 70px;
+    white-space: nowrap;
+    padding-top: 8px;
+    font-family: sans-serif;
+}
+
+.login-card .credentials {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.login-card .credentials h3 {
+    padding-top: 33px;
+    color: #eae8e8;
+    margin-left: 1px;
+    font-size: 14px;
+    margin-bottom: 15px;
+    font-family: sans-serif;
+    font-weight: 100;
+}
+
+.login-card .credentials #login-username {
+    width: 20vw;
+    height: 35px;
+    background-color: #454545;
+    border: 1px solid #454545;
+    border-radius: 10px;
+    margin-right: 15px;
+    padding-left: 40px;
+    color: #dad8d8;
+}
+
+#login-username::placeholder,
+#login-password::placeholder {
+    padding: 3px;
+    color: rgb(186, 184, 184);
+}
+
+#login-password::placeholder {
+    letter-spacing: 2px;
+
+}
+
+.login-card .credentials #person {
+    color: white;
+    margin-top: -25px;
+    margin-left: 10px;
+    background: #484848;
+    width: 20px;
+    padding: auto;
+    font-size: small;
+    padding-top: 1px;
+}
+
+.login-card .credentials #login-password {
+    width: 20vw;
+    height: 35px;
+    background-color: #454545;
+    border: 1px solid #454545;
+    border-radius: 10px;
+    margin-right: 15px;
+    padding-left: 40px;
+    padding-right: 2px;
+    color: #dad8d8;
+    letter-spacing: 2px;
+}
+
+.login-card .credentials #lock {
+    color: white;
+    margin-top: -25px;
+    margin-left: 10px;
+    background: #484848;
+    width: 20px;
+    padding: auto;
+    padding-top: 1px;
+    font-size: small;
+}
+
+#login-username:focus,
+#login-password:focus {
+    outline: none;
+    border: 1px solid #fff;
+    box-shadow: 0 0 5px white;
+    transition: 0.3s ease-in-out;
+}
+
+#log-in {
+    width: 100%;
+    height: 40px;
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: -5px;
+    margin-right: 11px;
+    border: 1px solid #6366F1;
+    border-radius: 30px;
+    background-color: #6366F1;
+    color: white;
+
+}
+
+#log-in:hover {
+    background-color: #5e57e3;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+.login-card .register {
+    color: #dad8d8;
+    margin-top: 30px;
+    font-family: sans-serif;
+    font-size: 11px;
+    font-weight: 100;
+}
+
+.login-card .register a {
+    color: #3d8add;
+    text-decoration: none;
+}
+
+.login-card .register a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+hr {
+    width: 100%;
+    height: 1px;
+    margin-top: 25px;
+    border: none;
+    background-color: #2a2a2a;
+}
+
+h5 {
+    color: #dad8d8;
+    font-size: 10px;
+    position: relative;
+    bottom: -15px;
+    font-family: sans-serif;
+}
+
+h5 i {
+    padding-right: 4px;
+}
+
+#login-username.error,
+#login-password.error {
+    border: 1px solid #ef4444;
+    animation: shake 0.4s ease-in-out;
+}
+
+
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    20%,
+    60% {
+        transform: translateX(-6px);
+    }
+
+    40%,
+    80% {
+        transform: translateX(6px);
+    }
+}
+
+#login-username:focus.error,
+#login-password:focus.error {
+    outline: none;
+    border: 1px solid #ef4444;
+    box-shadow: 0 0 5px rgba(239, 68, 68, 0.5);
+}
+
+#user-error,
+#password-error {
+    display: none;
+    visibility: hidden;
+    min-height: 14px;
+    color: #ef4444;
+    font-size: 11px;
+    font-family: sans-serif;
+    margin-top: 20px;
+    margin-bottom: -10px;
+}
+
+
+@media (max-width: 1024px) {
+    .login-card {
+        width: 50vw;
+    }
+
+    .login-card .credentials {
+        width: 100%;
+    }
+
+    .login-card .credentials #login-username,
+    .login-card .credentials #login-password {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
+@media (max-width: 768px) {
+    body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 25px 0;
+        box-sizing: border-box;
+    }
+
+    .login-card {
+        width: 85vw;
+        height: auto;
+        min-height: 0;
+        margin: auto;
+        padding: 35px 25px;
+        border-radius: 25px;
+    }
+
+    .login-card img {
+        margin-left: 0;
+    }
+
+    .loginhead {
+        margin-top: 18px;
+    }
+
+    .login-card h3 {
+        font-size: 23px;
+        margin-left: 0;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .login-card p {
+        margin-left: 0;
+        text-align: center;
+        white-space: normal;
+        line-height: 1.5;
+    }
+
+    .login-card .credentials {
+        width: 100%;
+    }
+
+    .login-card .credentials h3 {
+        padding-top: 28px;
+        text-align: left;
+        align-self: flex-start;
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .login-card .credentials #login-username,
+    .login-card .credentials #login-password {
+        width: 100%;
+        height: 40px;
+        box-sizing: border-box;
+        margin-right: 0;
+    }
+
+    #log-in {
+        width: 100%;
+    }
+
+    #user-error,
+    #password-error {
+        min-height: 14px;
+        margin-top: 13px;
+        margin-bottom: 0;
+        line-height: 1.4;
+    }
+
+    .login-card .register {
+        text-align: center;
+        line-height: 1.5;
+    }
+
+    hr {
+        width: 100%;
+    }
+
+    h5 {
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .login-card {
+        width: 92vw;
+        padding: 30px 20px;
+        border-radius: 22px;
+    }
+
+    .login-card h3 {
+        font-size: 21px;
+    }
+
+    .login-card p {
+        font-size: 11px;
+    }
+
+    .login-card .credentials h3 {
+        font-size: 13px;
+    }
+}
