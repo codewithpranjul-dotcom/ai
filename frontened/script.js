@@ -162,7 +162,7 @@ function addmessage(content, role) {
 }
 
 async function createconversationId(message) {
-    const create = await fetch("/conversations/create", {
+    const create = await fetch(`${window.API_BASE_URL}/conversations/create`, {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
@@ -226,7 +226,7 @@ async function send() {
             }
         }
 
-        const response = await fetch("/chat", {
+        const response = await fetch(`${window.API_BASE_URL}/chat`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -328,7 +328,7 @@ enhancebtn.addEventListener("click", async () => {
         <p>Enhancing Prompt..</p>
         `
         enhancebtn.disabled = true
-        const reply = await fetch("/enhance", {
+        const reply = await fetch(`${window.API_BASE_URL}/enhance`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -463,7 +463,7 @@ async function getuser() {
     profilename.textContent = "Loading...";
     profiletext.textContent = "..."
     try {
-        const response = await fetch("/me", {
+        const response = await fetch(`${window.API_BASE_URL}/me`, {
             method: "GET",
             credentials: "include"
         });
@@ -526,7 +526,7 @@ document.addEventListener("click", (event) => {
 
 logout.addEventListener("click", async (req, res) => {
     try {
-        const response = await fetch("/logout", {
+        const response = await fetch(`${window.API_BASE_URL}/logout`, {
             method: "POST",
             credentials: "include"
         });
@@ -559,7 +559,7 @@ register.addEventListener("click", () => {
 
 async function loadmessages(id) {
     try {
-        const response = await fetch(`/conversations/${id}/messages`, {
+        const response = await fetch(`${window.API_BASE_URL}/conversations/${id}/messages`, {
             method: "GET",
             credentials: "include"
         });
@@ -593,7 +593,7 @@ async function loadmessages(id) {
 }
 async function conversations() {
     try {
-        const response = await fetch("/conversations", {
+        const response = await fetch(`${window.API_BASE_URL}/conversations`, {
             method: "GET",
             credentials: "include"
         });

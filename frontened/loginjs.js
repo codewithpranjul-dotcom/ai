@@ -82,7 +82,7 @@ loginbtn.addEventListener("click", async () => {
     }
 
     try {
-        const response = await fetch("/login", {
+        const response = await fetch(`${window.API_BASE_URL}/login`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

@@ -142,7 +142,7 @@ registerbtn.addEventListener("click", async () => {
     }
     
     try {
-        const response = await fetch("/register", {
+        const response = await fetch(`${window.API_BASE_URL}/register`, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
