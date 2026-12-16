@@ -20,8 +20,8 @@ router.post("/", async (req, res) => {
             res.clearCookie("context.sid", {
                 path: "/",
                 httpOnly: true,
-                sameSite: "lax",
-                secure: false
+                sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
+                secure: process.env.NODE_ENV === "production"
             });
             res.json({
                 success: true,
